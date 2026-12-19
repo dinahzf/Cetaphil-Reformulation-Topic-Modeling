@@ -19,7 +19,7 @@ reliably they capture that shift.
 - Raw reviews are not included in this repository; see `data/README.md` for details
 
 ## Tools and Technique
-- **Python (Selenium, Beautiful Soup):** scraping reviews from the platform
+- **Python (Selenium, Beautiful Soup):** scraping reviews from the Female Daily platform
 - **langdetect, NLTK, Colloquial Indonesian Lexicon:** language filtering, stopword removal, slang normalization
 - **Gensim (LdaSeqModel):** Dynamic-LDA, topics evolving across 67 time slices
 - **BERTopic (Sentence-BERT, UMAP, HDBSCAN, c-TF-IDF):** Dynamic-BERTopic using multilingual embeddings
@@ -28,13 +28,10 @@ reliably they capture that shift.
 
 ## Key Insights
 - **Dynamic-LDA found 8 stable topics** (DTQ = 0.4770); Dynamic-BERTopic found 3 less stable topics (DTQ = 0.2186).
-- **SLS concern faded after reformulation:** "SLS" stayed among the top keywords of the ingredient topic until August 2022, then dropped out and gave way to general product terms. Mentions in raw reviews fell as well (e.g., 0 of 183 reviews in Nov 2024).
+- **SLS concern faded after reformulation:** "SLS" was among the top keywords of the ingredient topic through the August 2022 reformulation, then disappeared from it and was replaced by more general terms such as "clean", "product", and "Cetaphil". SLS mentions also became rare in the raw review text after the reformulation, for example none of the 183 reviews in November 2024 mentioned it.
 - **Discussion moved toward suitability for sensitive skin** and cleanliness after the reformulation.
 - **Model choice depends on the goal:** Dynamic-LDA suits long-term trend analysis; Dynamic-BERTopic reacts faster to short-term spikes but drops topics in months with few reviews.
 - **Caveat:** topic modeling shows *what is discussed*, not sentiment, so this does not prove the reformulation improved the product's image.
-
-## My Role
-First author. [Describe: data scraping, preprocessing, modeling, evaluation, writing.]
 
 ## Presentation Slide
 ![Slides overview](slides/overview.png)
