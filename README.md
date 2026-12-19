@@ -35,7 +35,7 @@ reliably they capture that shift.
 
 ## Project Files
 - [Presentation slides (PDF)](slides/Cetaphil-Review-Analysis-presentation.pdf)
-- [Published paper (PDF)](report/Cetaphil-Review-Analysis-paper.pdf)
+- [Published paper (PDF)](https://ieeexplore.ieee.org/document/11689904)
 - Code (Python notebooks):
   - [Web scraping](notebooks/Cetaphil-WebScraping.ipynb)
   - [Static & Dynamic LDA](notebooks/Cetaphil-StaticDynamicLDA.ipynb)
