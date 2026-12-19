@@ -1,1 +1,41 @@
-# Cetaphil-Reformulation-Topic-Modeling
+# Cetaphil Reformulation Review Analysis: Dynamic Topic Modeling with LDA & BERTopic
+
+## Description
+In August 2022, Cetaphil reformulated its Gentle Skin Cleanser, and customers voiced
+mixed reactions on Female Daily, one of Indonesia's largest beauty review platforms.
+This project follows how the themes in those reviews shifted month by month, from
+November 2019 to May 2025, and compares two dynamic topic modeling approaches on how
+reliably they capture that shift.
+
+## Goal
+- How did customer topics evolve before and after the reformulation?
+- Did concerns about specific ingredients (e.g., SLS) change over time?
+- Which model, Dynamic-LDA or Dynamic-BERTopic, tracks topic evolution more reliably?
+
+## Dataset
+- 7,097 Indonesian-language reviews of Cetaphil Gentle Skin Cleanser, scraped from Female Daily
+- 67 monthly time slices (Nov 2019 – May 2025); monthly volume ranges from 2 to 347 reviews
+- 86 non-Indonesian reviews removed via language detection
+- Raw reviews are not included in this repository; see `data/README.md` for details
+
+## Tools and Technique
+- **Python (Selenium, Beautiful Soup):** scraping reviews from the platform
+- **langdetect, NLTK, Colloquial Indonesian Lexicon:** language filtering, stopword removal, slang normalization
+- **Gensim (LdaSeqModel):** Dynamic-LDA, topics evolving across 67 time slices
+- **BERTopic (Sentence-BERT, UMAP, HDBSCAN, c-TF-IDF):** Dynamic-BERTopic using multilingual embeddings
+- **Dynamic Topic Quality (DTQ):** evaluates topic coherence, diversity, and stability over time
+- **Kaggle / Google Colab:** model training and scraping environments
+
+## Key Insights
+- **Dynamic-LDA found 8 stable topics** (DTQ = 0.4770); Dynamic-BERTopic found 3 less stable topics (DTQ = 0.2186).
+- **SLS concern faded after reformulation:** "SLS" stayed among the top keywords of the ingredient topic until August 2022, then dropped out and gave way to general product terms. Mentions in raw reviews fell as well (e.g., 0 of 183 reviews in Nov 2024).
+- **Discussion moved toward suitability for sensitive skin** and cleanliness after the reformulation.
+- **Model choice depends on the goal:** Dynamic-LDA suits long-term trend analysis; Dynamic-BERTopic reacts faster to short-term spikes but drops topics in months with few reviews.
+- **Caveat:** topic modeling shows *what is discussed*, not sentiment, so this does not prove the reformulation improved the product's image.
+
+## My Role
+First author. [Describe: data scraping, preprocessing, modeling, evaluation, writing.]
+
+## Presentation Slide
+![Slides overview](slides/overview.png)
+[Full slides (PDF)](slides/presentation.pdf) · [Full report (PDF)](report/paper.pdf)
