@@ -16,6 +16,7 @@ reliably they capture that shift.
 - 7,097 Indonesian-language reviews of Cetaphil Gentle Skin Cleanser, scraped from Female Daily
 - 67 monthly time slices (Nov 2019 – May 2025); monthly volume ranges from 2 to 347 reviews
 - 86 non-Indonesian reviews removed via language detection
+- Source: [Female Daily review](https://reviews.femaledaily.com/products/cleanser/facial-wash/cetaphil/gentle-skin-cleanser-5)
 
 ## Tools and Technique
 - **Python (Selenium, Beautiful Soup):** scraping reviews from the Female Daily platform
