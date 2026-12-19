@@ -24,7 +24,7 @@ reliably they capture that shift.
 - **Gensim (LdaSeqModel):** Dynamic-LDA, topics evolving across 67 time slices
 - **BERTopic (Sentence-BERT, UMAP, HDBSCAN, c-TF-IDF):** Dynamic-BERTopic using multilingual embeddings
 - **Dynamic Topic Quality (DTQ):** evaluates topic coherence, diversity, and stability over time
-- **Kaggle:** model training and scraping environments
+- **Kaggle Notebooks:** model training and scraping environments
 
 ## Key Insights
 - **Dynamic-LDA found 8 stable topics** (DTQ = 0.4770); Dynamic-BERTopic found 3 less stable topics (DTQ = 0.2186).
