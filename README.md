@@ -34,7 +34,8 @@ reliably they capture that shift.
 - **Caveat:** topic modeling shows *what is discussed*, not sentiment, so this does not prove the reformulation improved the product's image.
 
 ## Project Files
-- [Presentation slides (PDF)](slides/Cetaphil-Review-Analysis-presentation.pdf)
+- Slides
+<img width="3880" height="3320" alt="Cetaphil-Review-Analysis-slides" src="https://github.com/user-attachments/assets/9b814160-7840-4cc4-8a94-1105ef933d29" />
 - [Published paper (PDF)](https://ieeexplore.ieee.org/document/11689904)
 - Code (Python notebooks):
   - [Web scraping](notebooks/Cetaphil-WebScraping.ipynb)
