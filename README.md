@@ -36,6 +36,7 @@ reliably they capture that shift.
 ## Project Files
 - Slides
 <img width="3880" height="3320" alt="Cetaphil-Review-Analysis-slides" src="https://github.com/user-attachments/assets/9b814160-7840-4cc4-8a94-1105ef933d29" />
+
 - [Published paper (PDF)](https://ieeexplore.ieee.org/document/11689904)
 - Code (Python notebooks):
   - [Web scraping](notebooks/Cetaphil-WebScraping.ipynb)
